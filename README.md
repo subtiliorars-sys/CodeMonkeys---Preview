@@ -49,6 +49,11 @@ console with a live swarm visualizer, because tools should be a joy to look at.
 
 See [docs/ROADMAP.md](docs/ROADMAP.md). Spec: [docs/SPEC.md](docs/SPEC.md).
 
+## Fleet
+
+- **HQ:** https://github.com/subtiliorars-sys/CodeMonkeys
+- **Connectome:** https://github.com/subtiliorars-sys/neural-network/tree/main/connectome
+
 ## License
 
 MIT.
